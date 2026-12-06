@@ -1,0 +1,10 @@
+{
+  "name": "Inventario de Alimentos ISSSTE",
+  "short_name": "Inventario",
+  "description": "Control de entradas y salidas de alimentos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f5",
+  "theme_color": "#691C32",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
